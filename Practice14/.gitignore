@@ -1,0 +1,13 @@
+.dart_tool/
+build/
+.idea/
+.flutter-plugins*
+android/local.properties
+*.iml
+
+*.jks
+*.keystore
+android/key.properties
+env/*.local.json
+
+releases/
